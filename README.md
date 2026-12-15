@@ -21,6 +21,8 @@ Coordinate AI agents for long-running tasks, parallel work, and overnight workfl
 
 这套分工我从 2026 年 5 月的第一版过夜任务 skill 就开始做，和 Anthropic、Google、DeepSeek 最近公开的思路不谋而合；2026-11 对照他们的方案和本机 30 天数据又做了一轮取舍。[时间线与对照](research/2026-11-context-delegation.md)
 
+[实验提案：让执行代理自己取任务，能减少主对话的负担吗？](research/2026-12-isolated-execution.md) 给出一个能复现用户中途改口的例子，比较直接执行、任务书委派和后台按需回读。效果尚待验证。
+
 ## 核心功能/亮点
 
 - 适配过夜、无人值守、批量扫描、批量生成、长对话分析等高上下文任务。
